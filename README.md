@@ -134,7 +134,6 @@ That's it. Your work could help someone get in next year.
 ## Contributors
 
 <!-- Add contributors below -->
-- [(´・ω・`) = 2.25](https://github.com/heilcheng)
 - [Abir Chakraborty](https://github.com/abirc8010)
 - [Aditya Kumar](https://github.com/AS1100K)
 - [Akshat Baranwal](https://github.com/Akshatb2006)
@@ -147,6 +146,7 @@ That's it. Your work could help someone get in next year.
 - [Dishant Miyani](https://github.com/Dishant1804)
 - [Eddie Liu](https://github.com/taoerman)
 - [Gauri Ket](https://github.com/gauriket)
+- [haaail.](https://github.com/heilcheng)
 - [Habiba Ayman](https://github.com/habibayman)
 - [Hamees Sayed](https://github.com/hamees-sayed)
 - [Hari Srinivasan](https://github.com/Haz3-jolt)
